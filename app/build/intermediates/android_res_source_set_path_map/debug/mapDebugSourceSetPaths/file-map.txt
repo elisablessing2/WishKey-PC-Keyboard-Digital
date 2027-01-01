@@ -1,0 +1,8 @@
+com.laptopkeyboard.ime.app-pngs-0 C:\Users\user\.gemini\antigravity\scratch\laptop-keyboard-ime\app\build\generated\res\pngs\debug
+com.laptopkeyboard.ime.app-updated_navigation_xml-1 C:\Users\user\.gemini\antigravity\scratch\laptop-keyboard-ime\app\build\generated\updated_navigation_xml\debug
+com.laptopkeyboard.ime.app-packageDebugResources-2 C:\Users\user\.gemini\antigravity\scratch\laptop-keyboard-ime\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.laptopkeyboard.ime.app-packageDebugResources-3 C:\Users\user\.gemini\antigravity\scratch\laptop-keyboard-ime\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.laptopkeyboard.ime.app-debug-4 C:\Users\user\.gemini\antigravity\scratch\laptop-keyboard-ime\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.laptopkeyboard.ime.app-debug-5 C:\Users\user\.gemini\antigravity\scratch\laptop-keyboard-ime\app\src\debug\res
+com.laptopkeyboard.ime.app-main-6 C:\Users\user\.gemini\antigravity\scratch\laptop-keyboard-ime\app\src\main\res
+gradleHome-0 C:\Users\user\.gemini\antigravity\brain\68e30e2b-31df-4ea7-8e5e-02afbf4eb5bc\scratch\gradle-home

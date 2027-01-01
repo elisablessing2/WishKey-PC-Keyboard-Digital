@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.laptopkeyboard.ime.model.KeyboardLayoutTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2027-01-01T10:51:18.060Z" hostname="MSI" time="0.089">
+  <properties/>
+  <testcase name="disablingAllFKeyFunctionsMakesF1ThroughF12RegularKeys" classname="com.laptopkeyboard.ime.model.KeyboardLayoutTest" time="0.059"/>
+  <testcase name="pcKeyboardAlwaysKeepsNumberRowEvenWhenNumberToggleIsOff" classname="com.laptopkeyboard.ime.model.KeyboardLayoutTest" time="0.004"/>
+  <testcase name="disablingPcFKeyRowRemovesF1ThroughF12AndKeepsEscOnFirstRow" classname="com.laptopkeyboard.ime.model.KeyboardLayoutTest" time="0.002"/>
+  <testcase name="reassigningAndDisablingIndividualFKeyFunctionsWorks" classname="com.laptopkeyboard.ime.model.KeyboardLayoutTest" time="0.0"/>
+  <testcase name="mobileQwertyArrangementProvidesGboardStyleRowsEmojiAndSymbolsWithoutFKeys" classname="com.laptopkeyboard.ime.model.KeyboardLayoutTest" time="0.002"/>
+  <testcase name="mobileNumberPadProvidesDigitsAndNumericSymbolsOnly" classname="com.laptopkeyboard.ime.model.KeyboardLayoutTest" time="0.006"/>
+  <testcase name="mobileModPageProvidesSpecialKeysFKeysXKeyInsteadOfSpaceAndNavigationOnlyControls" classname="com.laptopkeyboard.ime.model.KeyboardLayoutTest" time="0.0"/>
+  <testcase name="mobileNumberRowToggleControlsTopDigitsWhileKeepingBackspaceAndSymbolToggle" classname="com.laptopkeyboard.ime.model.KeyboardLayoutTest" time="0.002"/>
+  <testcase name="fullLayoutContainsAllRequiredLaptopKeys" classname="com.laptopkeyboard.ime.model.KeyboardLayoutTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

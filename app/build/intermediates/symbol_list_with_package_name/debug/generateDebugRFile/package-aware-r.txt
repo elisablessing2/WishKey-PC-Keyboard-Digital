@@ -1,0 +1,27 @@
+com.laptopkeyboard.ime
+color ic_launcher_background
+drawable ic_meta_command
+drawable ic_meta_diamond
+drawable ic_meta_windows
+drawable ic_shift_outline
+drawable ic_slider_typewrite
+drawable ic_theme_moon
+drawable ic_theme_phone
+drawable ic_theme_sun
+drawable wishkey_logo
+font bluu_next_titling
+font carentro_demo
+font coolvetica_rg
+font game_of_squids
+font kolak
+font lemonmilk_regular
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+raw key_click_sound_1
+raw key_click_sound_2
+string app_name
+string ime_service_name
+string settings_title
+style Theme_LaptopKeyboardIME
+xml method

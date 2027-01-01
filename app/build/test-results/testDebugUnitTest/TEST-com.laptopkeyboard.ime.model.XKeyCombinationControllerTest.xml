@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.laptopkeyboard.ime.model.XKeyCombinationControllerTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2027-01-01T10:51:18.168Z" hostname="MSI" time="0.008">
+  <properties/>
+  <testcase name="threeAndFiveKeyChainedCombinationsWorkUpToMaxFive" classname="com.laptopkeyboard.ime.model.XKeyCombinationControllerTest" time="0.005"/>
+  <testcase name="twoKeyPairFlowDispatchesFirstAndSecondKey" classname="com.laptopkeyboard.ime.model.XKeyCombinationControllerTest" time="0.0"/>
+  <testcase name="longPressLockCollectsUpToFiveKeysAndSendsOnNextTap" classname="com.laptopkeyboard.ime.model.XKeyCombinationControllerTest" time="0.0"/>
+  <testcase name="singleClickTurnsXKeyOffAfterTurningItOn" classname="com.laptopkeyboard.ime.model.XKeyCombinationControllerTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

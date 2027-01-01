@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.laptopkeyboard.ime.settings.ThemeColorUtilsTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2027-01-01T10:51:18.181Z" hostname="MSI" time="0.076">
+  <properties/>
+  <testcase name="universalPaletteMaintainsHighFontContrastAndDistinctKeyShades" classname="com.laptopkeyboard.ime.settings.ThemeColorUtilsTest" time="0.039"/>
+  <testcase name="characterKeysAndFunctionalKeysAreClassifiedCorrectly" classname="com.laptopkeyboard.ime.settings.ThemeColorUtilsTest" time="0.001"/>
+  <testcase name="onboardingDefaultsAndUiThemeModeCycleWorkCorrectly" classname="com.laptopkeyboard.ime.settings.ThemeColorUtilsTest" time="0.001"/>
+  <testcase name="hexRoundTripMatchesRgbChannels" classname="com.laptopkeyboard.ime.settings.ThemeColorUtilsTest" time="0.012"/>
+  <testcase name="savedThemeCodecRoundTripsAndCapsAtThreeThemes" classname="com.laptopkeyboard.ime.settings.ThemeColorUtilsTest" time="0.019"/>
+  <testcase name="keyClickAudioSettingsClampVolumePitchAndHandleSilentAndSpecialKeys" classname="com.laptopkeyboard.ime.settings.ThemeColorUtilsTest" time="0.002"/>
+  <testcase name="repeatKeyFilteringAndTimingClampsWorkCorrectly" classname="com.laptopkeyboard.ime.settings.ThemeColorUtilsTest" time="0.001"/>
+  <testcase name="defaultDesignMatchesRequestedConfigurationAndIncludesDeepCoralPreset" classname="com.laptopkeyboard.ime.settings.ThemeColorUtilsTest" time="0.0"/>
+  <testcase name="brightnessScalesOutputColor" classname="com.laptopkeyboard.ime.settings.ThemeColorUtilsTest" time="0.001"/>
+  <testcase name="parseHexSupportsWithoutHashAndRejectsInvalid" classname="com.laptopkeyboard.ime.settings.ThemeColorUtilsTest" time="0.0"/>
+  <testcase name="heightPercentFontSizeAndCornerRadiusClampProperly" classname="com.laptopkeyboard.ime.settings.ThemeColorUtilsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

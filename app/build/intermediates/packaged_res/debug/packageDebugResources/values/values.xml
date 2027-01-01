@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#B7E966</color>
+    <string name="app_name">WishKey</string>
+    <string name="ime_service_name">WishKey Keyboard</string>
+    <string name="settings_title">WishKey Settings</string>
+    <style name="Theme.LaptopKeyboardIME" parent="android:Theme.Material.NoActionBar"/>
+</resources>
